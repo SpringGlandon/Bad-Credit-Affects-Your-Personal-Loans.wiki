@@ -1,5 +1,3 @@
-                                      ![](https://i.imgur.com/PAetf8U.jpg)
-
 Personal loans are loans that are not secured against anything of monetary value. This means that the lender has nothing to take from you if you do not make payments. A mortgage is not considered a personal loan because the money is borrowed against your house. They are often also called unsecured loans and have many pros and cons. However, when you have bad credit, the cons can stack up quickly.
 
 When banks and lenders consider handling [personal loans](https://en.wikipedia.org/wiki/Loan), they rarely consider lending amounts smaller than $1,000 regardless of your credit score. This doesn’t mean that applying for a larger loan will guarantee approval from the lender. Like any other type of lending situation, a low credit score raises your chances of being denied outright.
